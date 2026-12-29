@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 28" width="1200" height="28" role="presentation" aria-hidden="true">
+  <defs>
+    <linearGradient id="divGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF5708" stop-opacity="0" />
+      <stop offset="30%" stop-color="#FF5708" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#FFB59C" stop-opacity="0.9" />
+      <stop offset="70%" stop-color="#44E2CD" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#44E2CD" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <style>
+    .dot { animation: glow 2.4s ease-in-out infinite; }
+    .d2 { animation-delay: 0.4s; }
+    .d3 { animation-delay: 0.8s; }
+    @keyframes glow {
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 1; }
+    }
+  </style>
+  <line x1="20" y1="14" x2="1180" y2="14" stroke="url(#divGrad)" stroke-width="1.5" stroke-linecap="round" />
+  <circle class="dot" cx="580" cy="14" r="3" fill="#FF5708" />
+  <circle class="dot d2" cx="600" cy="14" r="3.5" fill="#FFB59C" />
+  <circle class="dot d3" cx="620" cy="14" r="3" fill="#44E2CD" />
+</svg>
